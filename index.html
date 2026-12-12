@@ -102,7 +102,9 @@ ul{margin:8px 0 0;padding-left:20px;color:var(--muted);font-size:14.5px}li{margi
         <h3>State Management</h3>
         <div class="chips"><span class="chip">Redux</span><span class="chip">Zustand</span><span class="chip">Recoil</span><span class="chip">Vuex</span><span class="chip">Pinia</span></div>
         <h3>Backend</h3>
-        <div class="chips"><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">Python &amp; Django</span><span class="chip">PHP</span><span class="chip">WordPress</span></div>
+        <div class="chips"><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">Python &amp; Django</span><span class="chip">PHP</span></div>
+        <h3>CMS, E-commerce &amp; Design</h3>
+        <div class="chips"><span class="chip">WordPress</span><span class="chip">Shopify</span><span class="chip">Wix</span><span class="chip">Figma</span><span class="chip">Graphic Design</span></div>
         <h3>Databases</h3>
         <div class="chips"><span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">MongoDB</span><span class="chip">Firebase</span><span class="chip">Prisma</span></div>
         <h3>APIs &amp; Cloud</h3>
@@ -183,7 +185,7 @@ ul{margin:8px 0 0;padding-left:20px;color:var(--muted);font-size:14.5px}li{margi
     var dark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);
     root.setAttribute('data-theme',dark?'light':'dark');
   });
-  var words=['React & Next.js','Node.js & Express','React Native Apps','WordPress, Django & PHP','AWS Cloud'],w=0,c=0,del=false,el=document.getElementById('typing');
+  var words=['React & Next.js','Node.js & Express','React Native Apps','WordPress, Shopify & Wix','Figma & Graphic Design','Django & PHP','AWS Cloud'],w=0,c=0,del=false,el=document.getElementById('typing');
   function tick(){
     var t=words[w];c+=del?-1:1;el.textContent=t.slice(0,c);
     var d=del?40:80;
